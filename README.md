@@ -4,7 +4,7 @@ A menu-driven console application written in **C** that stores, processes and an
 
 Built as the **CSE103 Mini Project**, using loops, two-dimensional arrays, user-defined functions and pointers.
 
-![Main Menu](screenshots/1-main-menu.png)
+![Main Menu](1-main-menu.png)
 
 ## Features
 
@@ -67,22 +67,22 @@ Linux / macOS:
 ## Screenshots
 
 ### Entering student information
-![Enter Student Data](screenshots/2-enter-student-data.png)
+![Enter Student Data](2-enter-student-data.png)
 
 ### All students' results
-![All Results](screenshots/3-all-results.png)
+![All Results](3-all-results.png)
 
 ### Class performance summary
-![Class Summary](screenshots/4-class-summary.png)
+![Class Summary](4-class-summary.png)
 
 ### Searching a student by ID
-![Search Student](screenshots/5-search-student.png)
+![Search Student](5-search-student.png)
 
 ## Project Structure
 
 ```
 ├── student_performance.c   # Complete source code
-├── screenshots/            # Program output screenshots
+├── *.png                   # Program output screenshots
 └── README.md
 ```
 
